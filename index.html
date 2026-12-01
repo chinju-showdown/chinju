@@ -3346,7 +3346,7 @@ const T_BY={};TITLES.forEach(t=>T_BY[t.id]=t);
 /* ---- report window: receipt number + thank-you list ----
    THX entries: [fingerprint of the receipt number, 'b' bug / 'i' idea / 'o' other, 1 = special thanks]
    only fingerprints are stored here, so the list never reveals anyone's number. */
-const THX=[['bd326ed118132742','o',0,{ch:'leopa',skin:1}],['a6c0c73ad197f039','b',1]];
+const THX=[['bd326ed118132742','o',0,{ch:'leopa',skin:1}],['a6c0c73ad197f039','b',1],['52a4462df42be27e','b',1]];
 const FORM_URL='https://docs.google.com/forms/d/e/1FAIpQLSdBoAc_aTh2MoU7OP82JGLkWWryhdSpyJfE1Ct6ixfwFvjgQQ/viewform';
 const RC_A='23456789ABCDEFGHJKMNPQRSTUVWXYZ';
 function thxHash(str){str='chinju-thx|'+str;let h1=0xdeadbeef,h2=0x41c6ce57;for(let i=0;i<str.length;i++){const c=str.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677);}
